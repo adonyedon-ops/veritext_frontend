@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Threat Scanner — VeriText</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="wrap nav-inner">
+      <a href="index.html" class="brand"><span class="status-dot"></span> VeriText</a>
+      <div class="nav-links">
+        <a href="index.html">Overview</a>
+        <a href="scanner.html" class="active">Threat Scanner</a>
+        <a href="reports.html">Audit Archive</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="wrap single-col">
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>New Threat Inspection</h2>
+          <p class="muted">Paste suspicious content below or load a sample scenario to test the engine.</p>
+        </div>
+        <div class="samples">
+          <button type="button" id="sample-sms" class="chip">Parcel SMS</button>
+          <button type="button" id="sample-offer" class="chip">Job Scam DM</button>
+          <button type="button" id="sample-clean" class="chip">Bank Notice</button>
+        </div>
+      </div>
+
+      <form id="check-form">
+        <label>Source Channel
+          <select id="source">
+            <option value="SMS">SMS / Text Message</option>
+            <option value="WhatsApp / Direct Message">WhatsApp / Direct Message</option>
+            <option value="Email">Email</option>
+            <option value="URL">Website Link</option>
+          </select>
+        </label>
+
+        <label>Suspect Text or URL
+          <textarea id="text" rows="6" required placeholder="Paste an SMS, WhatsApp message, email, or link to inspect..."></textarea>
+        </label>
+
+        <button type="submit" id="run-btn" class="primary-btn">Run Threat Analysis</button>
+      </form>
+
+      <div id="output" class="output hidden"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

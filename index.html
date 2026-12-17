@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VeriText — Phishing & Scam Intelligence</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="wrap nav-inner">
+      <a href="index.html" class="brand"><span class="status-dot"></span> VeriText</a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Overview</a>
+        <a href="scanner.html">Threat Scanner</a>
+        <a href="reports.html">Audit Archive</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="wrap hero">
+    <span class="eyebrow">Full-Stack Security Utility</span>
+    <h1>Detect Phishing & Social Engineering Before You Click.</h1>
+    <p class="hero-sub">
+      VeriText inspects suspicious SMS alerts, WhatsApp job offers, and unverified links using real-time pattern analysis and AI risk scoring—logging every threat to a live cloud database.
+    </p>
+
+    <div class="hero-actions">
+      <a href="scanner.html" class="primary-btn">Launch Threat Scanner →</a>
+      <a href="reports.html" class="secondary-btn">Browse Audit Archive</a>
+    </div>
+
+    <div class="stats-row hero-stats">
+      <div class="stat-card">
+        <span class="stat-label">Total Messages Inspected</span>
+        <strong id="stat-total">0</strong>
+      </div>
+      <div class="stat-card danger">
+        <span class="stat-label">High-Risk Threats Flagged</span>
+        <strong id="stat-high">0</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Average Threat Score</span>
+        <strong id="stat-avg">0%</strong>
+      </div>
+    </div>
+
+    <div class="features-grid">
+      <div class="panel">
+        <h3>1. Multi-Channel Inspection</h3>
+        <p class="muted">Analyze SMS, WhatsApp messages, emails, and raw URLs with instant red-flag highlighting.</p>
+      </div>
+      <div class="panel">
+        <h3>2. Automated Risk Scoring</h3>
+        <p class="muted">Assigns a 0–100 threat score and classifies credential harvesting, fake delivery, and advance-fee lures.</p>
+      </div>
+      <div class="panel">
+        <h3>3. Persistent Cloud Audit Log</h3>
+        <p class="muted">Every inspection is stored in MongoDB Atlas via a RESTful Node/Express backend for team review.</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

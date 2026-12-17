@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Audit Archive — VeriText</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="wrap nav-inner">
+      <a href="index.html" class="brand"><span class="status-dot"></span> VeriText</a>
+      <div class="nav-links">
+        <a href="index.html">Overview</a>
+        <a href="scanner.html">Threat Scanner</a>
+        <a href="reports.html" class="active">Audit Archive</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="wrap single-col">
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>Database Audit Archive</h2>
+          <p class="muted">All inspected messages saved in MongoDB Atlas.</p>
+        </div>
+        <div class="controls">
+          <input type="search" id="search-input" placeholder="Search keyword or category..." />
+          <select id="risk-filter">
+            <option value="ALL">All Risk Levels</option>
+            <option value="High">High Risk</option>
+            <option value="Medium">Medium Risk</option>
+            <option value="Low">Low Risk</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="log-list" class="log-list">
+        <p class="status-msg">Loading records from database...</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
